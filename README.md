@@ -1,23 +1,16 @@
-# Roadbook System
+## Scarica i programmi
 
-Roadbook System è una suite gratuita e open source per preparare e seguire roadbook e organizzare raduni non competitivi, dove il copilota conta quanto il pilota.
+Scegli il programma che ti serve. Su Windows e Android, scarica ed estrai lo ZIP. Su iPhone, apri RB Reader Web in Safari.
 
-**[Scarica i programmi e i sorgenti aggiornati](https://github.com/CrolMax/roadbook-system/releases)**
+| Programma | Sistema | A cosa serve | Download |
+| --- | --- | --- | --- |
+| **RB Explorer** | Windows | Pianifica il percorso. | [Scarica ZIP · 1.05](https://github.com/CrolMax/roadbook-system/releases/download/explorer1.05/RB.Explorer.zip) |
+| **RB Recorder** | Android | Registra la traccia GPS e le note vocali durante la ricognizione. | [Scarica ZIP · 1.2.3](https://github.com/CrolMax/roadbook-system/releases/download/RB_Recorder_1.2.3/RB.Recorder-1.2.3.zip) |
+| **RB Editor** | Windows | Crea il roadbook da stampare o da usare con Reader. | [Scarica ZIP](https://github.com/CrolMax/roadbook-system/releases/download/suite-v1/RB.EDITOR.zip) |
+| **RB Reader Android** | Android | Segue il roadbook e registra le convalide. | [Scarica ZIP · 3.1.1](https://github.com/CrolMax/roadbook-system/releases/download/reader-v3.1.1/RB.READERv3.1.1.zip) |
+| **RB Reader Web** | iPhone e Android | Segue il roadbook nel browser. | [Apri Reader Web](https://crolmax.github.io/rb-reader-web/) |
+| **RB Ranking** | Windows | Elabora i risultati e genera la classifica. | [Scarica ZIP](https://github.com/CrolMax/roadbook-system/releases/download/suite-v1/RB.Ranking.zip) |
+| **GPX TO JSON** | Windows | Converte tracce e waypoint GPX per RB Editor. | [Scarica ZIP](https://github.com/CrolMax/roadbook-system/releases/download/suite-v1/GPX.TO.JSON.zip) |
+| **INSERT & ADD** | Windows | Inserisce deviazioni o prolunga un percorso. | [Scarica ZIP](https://github.com/CrolMax/roadbook-system/releases/download/suite-v1/INSERT.ADD.zip) |
 
-Nella sezione **Assets** della release trovi uno ZIP per installare ogni programma e uno ZIP con i relativi sorgenti.
-
-## Come si usano i programmi
-
-| Programma | Sistema | A cosa serve |
-| --- | --- | --- |
-| **RB Explorer** | Windows | Pianifica il percorso. |
-| **RB Recorder** | Android 11+ | Registra la traccia GPS e le note vocali da importare in RB Editor. |
-| **RB Editor** | Windows | Crea il roadbook da stampare o da usare con RB Reader. |
-| **RB Reader** | Android 11+ | Permette di seguire il roadbook e registra i dati di navigazione. |
-| **RB Ranking** | Windows | Elabora i risultati di RB Reader quando è prevista una classifica. |
-| **GPX TO JSON** | Windows | Converte tracce e waypoint GPX nel formato JSON di RB Editor. |
-| **INSERT & ADD** | Windows | Inserisce deviazioni o aggiunge prolungamenti a un percorso esistente. |
-
-La suite è nata in parte da un sogno, la Dakar di Thierry Sabine, e in parte dalla nostalgia per la 24 Ore del Frignano e per altri eventi organizzati con passione dai club.
-
-[Manuali, video e sito ufficiale](https://www.roadbook-system.com/)
+[Cronologia delle versioni e sorgenti](https://github.com/CrolMax/roadbook-system/releases)
